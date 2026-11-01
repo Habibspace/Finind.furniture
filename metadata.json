@@ -1,0 +1,8 @@
+{
+  "name": "HALDEN™ — Timeless Scandinavian Furniture",
+  "description": "High-end luxury Scandinavian furniture landing page inspired by modern editorial print magazines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
