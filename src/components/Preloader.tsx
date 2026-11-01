@@ -90,7 +90,7 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
                 }}
               >
                 <img
-                  src="/src/assets/images/sofa_modular_beige_1793027555790.jpg"
+                  src="/images/sofa_modular_beige_1793027555790.jpg"
                   alt="Finind Design Editorial Subject"
                   className="w-full h-full object-cover"
                 />

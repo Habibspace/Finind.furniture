@@ -37,7 +37,7 @@ export default function MarqueeBanner({ onChairClick }: MarqueeBannerProps) {
             title="Finind Armchair"
           >
             <img
-              src="/src/assets/images/chair_teal_armchair_1793027554931.jpg"
+              src="/images/chair_teal_armchair_1793027554931.jpg"
               alt="Teal Armchair"
               className="w-10 h-10 sm:w-14 sm:h-14 md:w-18 md:h-18 lg:w-20 lg:h-20 object-contain mix-blend-multiply drop-shadow-md group-hover:rotate-3 transition-transform duration-300"
             />
@@ -49,7 +49,7 @@ export default function MarqueeBanner({ onChairClick }: MarqueeBannerProps) {
             title="Cognac Leather Chair"
           >
             <img
-              src="/src/assets/images/chair_cognac_leather_1793027554900.jpg"
+              src="/images/chair_cognac_leather_1793027554900.jpg"
               alt="Cognac Leather Chair"
               className="w-10 h-10 sm:w-14 sm:h-14 md:w-18 md:h-18 lg:w-20 lg:h-20 object-contain mix-blend-multiply drop-shadow-md group-hover:-rotate-3 transition-transform duration-300"
             />

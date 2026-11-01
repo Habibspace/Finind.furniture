@@ -28,7 +28,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Finind Studio Archive',
     featuredSubtitle: 'Complete Collection · Solid Oak, Ash & Bespoke Finishes',
     priceStarting: '$499',
-    image: '/src/assets/images/lifestyle_living_room_1793006125424.jpg',
+    image: '/images/lifestyle_living_room_1793006125424.jpg',
     alt: 'Finind Studio Living Room Collection',
   },
   {
@@ -39,7 +39,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Modular Living Sofa',
     featuredSubtitle: 'Sectional Lounge · High Resilience Foam & Natural Linen',
     priceStarting: '$2,499',
-    image: '/src/assets/images/sofa_modular_beige_1793027555790.jpg',
+    image: '/images/sofa_modular_beige_1793027555790.jpg',
     alt: 'Modular Living Sofa in Natural Beige Linen',
   },
   {
@@ -50,7 +50,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Elara Bouclé Armchair',
     featuredSubtitle: 'Sculptural Tub Silhouette · FSC Solid Oak Base',
     priceStarting: '$899',
-    image: '/src/assets/images/chair_boucle_tub_armchair_1793036387141.jpg',
+    image: '/images/chair_boucle_tub_armchair_1793036387141.jpg',
     alt: 'Elara Bouclé Tub Armchair',
   },
   {
@@ -61,7 +61,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Nord Oval Dining Suite',
     featuredSubtitle: 'Solid Natural Ash · Chamfered Edge Architecture',
     priceStarting: '$1,850',
-    image: '/src/assets/images/hero_dining_table_1793006123238.jpg',
+    image: '/images/hero_dining_table_1793006123238.jpg',
     alt: 'Nord Oval Dining Suite in Natural Ash',
   },
   {
@@ -72,7 +72,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Vega Slatted Credenza',
     featuredSubtitle: 'Tambour Fluted Doors · Solid Smoked Oak & Brass Stems',
     priceStarting: '$2,199',
-    image: '/src/assets/images/sideboard_wood_credenza_1793006125267.jpg',
+    image: '/images/sideboard_wood_credenza_1793006125267.jpg',
     alt: 'Vega Slatted Credenza in Smoked Oak',
   },
   {
@@ -83,7 +83,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Freya Platform Bed',
     featuredSubtitle: 'Low-Profile Scandinavian Frame · Solid Danish Oak',
     priceStarting: '$2,350',
-    image: '/src/assets/images/bed_scandinavian_oak_1793037055520.jpg',
+    image: '/images/bed_scandinavian_oak_1793037055520.jpg',
     alt: 'Freya Platform Bed in Scandinavian Oak',
   },
   {
@@ -94,7 +94,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Sora Floating Nightstand',
     featuredSubtitle: 'Wall-Mounted Minimalist Drawer · Cable Channel Routing',
     priceStarting: '$499',
-    image: '/src/assets/images/bedside_floating_nightstand_1793037056711.jpg',
+    image: '/images/bedside_floating_nightstand_1793037056711.jpg',
     alt: 'Sora Floating Nightstand in Natural Ash',
   },
   {
@@ -105,7 +105,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Mantis Pleated Pendant',
     featuredSubtitle: 'Hand-Pleated Linen · Spun Brass Hardware & Warm Diffuser',
     priceStarting: '$380',
-    image: '/src/assets/images/lighting_sculptural_lamp_1793037057066.jpg',
+    image: '/images/lighting_sculptural_lamp_1793037057066.jpg',
     alt: 'Mantis Pleated Brass and Linen Pendant Lamp',
   },
   {
@@ -116,7 +116,7 @@ const CATEGORY_ITEMS: CategoryItem[] = [
     featuredTitle: 'Kura Architectural Pill Mirror',
     featuredSubtitle: 'Steam-Bent White Oak Frame · Distortion-Free Glass',
     priceStarting: '$520',
-    image: '/src/assets/images/mirror_architectural_wood_1793037057093.jpg',
+    image: '/images/mirror_architectural_wood_1793037057093.jpg',
     alt: 'Kura Architectural Pill Mirror in Natural Oak',
   },
 ];

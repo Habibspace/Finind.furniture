@@ -132,7 +132,7 @@ export default function Hero({
             className="group cursor-pointer aspect-[16/10] w-full bg-[#E0DDD5] overflow-hidden shadow-xs"
           >
             <img
-              src="/src/assets/images/sofa_modular_beige_1793027555790.jpg"
+              src="/images/sofa_modular_beige_1793027555790.jpg"
               alt="Modular Sofa"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
             />
@@ -163,7 +163,7 @@ export default function Hero({
                 className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
               >
                 <img
-                  src="/src/assets/images/sideboard_wood_credenza_1793006125267.jpg"
+                  src="/images/sideboard_wood_credenza_1793006125267.jpg"
                   alt="Vega Sideboard"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -174,7 +174,7 @@ export default function Hero({
                 className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
               >
                 <img
-                  src="/src/assets/images/hero_dining_table_1793006123238.jpg"
+                  src="/images/hero_dining_table_1793006123238.jpg"
                   alt="Nord Oval Dining Suite"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -220,7 +220,7 @@ export default function Hero({
               </div>
               <div className="w-24 h-18 bg-[#E0DDD5] overflow-hidden shadow-xs">
                 <img
-                  src="/src/assets/images/chair_red_curvy_chaise_1793032032304.jpg"
+                  src="/images/chair_red_curvy_chaise_1793032032304.jpg"
                   alt="Collection 2026 - Red Curvy Armchair"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -241,7 +241,7 @@ export default function Hero({
             >
               <div className="w-16 h-16 bg-[#E8E4DA] overflow-hidden shadow-xs shrink-0 mb-1.5">
                 <img
-                  src="/src/assets/images/chair_black_dining_1793027555543.jpg"
+                  src="/images/chair_black_dining_1793027555543.jpg"
                   alt="Dining Chair"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -296,7 +296,7 @@ export default function Hero({
             className="group cursor-pointer aspect-[16/9] w-full bg-[#E0DDD5] overflow-hidden shadow-xs"
           >
             <img
-              src="/src/assets/images/sofa_modular_beige_1793027555790.jpg"
+              src="/images/sofa_modular_beige_1793027555790.jpg"
               alt="Modular Sofa"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
             />
@@ -319,7 +319,7 @@ export default function Hero({
                 className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
               >
                 <img
-                  src="/src/assets/images/sideboard_wood_credenza_1793006125267.jpg"
+                  src="/images/sideboard_wood_credenza_1793006125267.jpg"
                   alt="Vega Sideboard"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -340,7 +340,7 @@ export default function Hero({
                 className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
               >
                 <img
-                  src="/src/assets/images/hero_dining_table_1793006123238.jpg"
+                  src="/images/hero_dining_table_1793006123238.jpg"
                   alt="Nord Oval Dining Suite"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -386,7 +386,7 @@ export default function Hero({
               </div>
               <div className="w-28 xl:w-32 h-20 xl:h-22 bg-[#E0DDD5] overflow-hidden shadow-xs">
                 <img
-                  src="/src/assets/images/chair_red_curvy_chaise_1793032032304.jpg"
+                  src="/images/chair_red_curvy_chaise_1793032032304.jpg"
                   alt="Collection 2026 - Red Curvy Armchair"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -413,7 +413,7 @@ export default function Hero({
 
               <div className="w-18 h-18 xl:w-20 xl:h-20 bg-[#E8E4DA] overflow-hidden shadow-xs shrink-0">
                 <img
-                  src="/src/assets/images/chair_black_dining_1793027555543.jpg"
+                  src="/images/chair_black_dining_1793027555543.jpg"
                   alt="Dining Chair"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -475,7 +475,7 @@ export default function Hero({
                 className="group cursor-pointer aspect-[16/9] w-full bg-[#E0DDD5] overflow-hidden shadow-xs"
               >
                 <img
-                  src="/src/assets/images/sofa_modular_beige_1793027555790.jpg"
+                  src="/images/sofa_modular_beige_1793027555790.jpg"
                   alt="Modular Sofa"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
@@ -498,7 +498,7 @@ export default function Hero({
                   className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
                 >
                   <img
-                    src="/src/assets/images/sideboard_wood_credenza_1793006125267.jpg"
+                    src="/images/sideboard_wood_credenza_1793006125267.jpg"
                     alt="Vega Sideboard"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
@@ -508,7 +508,7 @@ export default function Hero({
                   className="group cursor-pointer aspect-[4/3] bg-[#E0DDD5] overflow-hidden shadow-xs"
                 >
                   <img
-                    src="/src/assets/images/hero_dining_table_1793006123238.jpg"
+                    src="/images/hero_dining_table_1793006123238.jpg"
                     alt="Nord Oval Dining Suite"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   />

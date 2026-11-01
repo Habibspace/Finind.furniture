@@ -42,19 +42,19 @@ export default function AboutPage({ onNavigate }: AboutPageProps) {
       name: 'Lukas Bendix',
       role: 'Master Cabinetmaker & Wood Director',
       bio: 'Directing the joinery at our Los Angeles workshop, Lukas specializes in compound curves, chamfered edge profiles, and precision custom architectural cabinetry.',
-      image: '/src/assets/images/chair_black_dining_1793027555543.jpg',
+      image: '/images/chair_black_dining_1793027555543.jpg',
     },
     {
       name: 'Kirsten Holm',
       role: 'Textile & Upholstery Curator',
       bio: 'Collaborating directly with heritage mills and sustainable textile houses, Kirsten curates pure wool bouclés and cotton velvets with enduring tactile richness.',
-      image: '/src/assets/images/sofa_crimson_velvet_1793006124449.jpg',
+      image: '/images/sofa_crimson_velvet_1793006124449.jpg',
     },
     {
       name: 'Finind Design Studio',
       role: 'Custom Manufacturing & Architecture',
       bio: 'Based at 5108 W Adams Blvd in Los Angeles, our studio fuses minimalist aesthetics with bespoke custom manufacturing for residential and commercial commissions.',
-      image: '/src/assets/images/hero_dining_table_1793006123238.jpg',
+      image: '/images/hero_dining_table_1793006123238.jpg',
     },
   ];
 
