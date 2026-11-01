@@ -79,7 +79,6 @@ export default function CataloguePage({
             <div className="text-sm sm:text-base font-condensed tracking-[0.14em] text-[#D31D21] uppercase text-left md:text-right leading-relaxed font-normal">
               <div>SOLID TIMBERS · NATURAL WOOL · AGED BRASS</div>
               <div>CRAFTED IN DENMARK · SHIPPED GLOBALLY</div>
-              <div className="mt-1 text-[#1A1A1A]/70">SHOWING {filteredProducts.length} OF {products.length} OBJECTS</div>
             </div>
           </div>
         </div>
