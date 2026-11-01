@@ -9,22 +9,14 @@ interface PreloaderProps {
 const PRELOADER_IMAGES = [
   '/images/sofa_modular_beige_1793027555790.jpg',
   '/images/chair_boucle_lounge_1793006124321.jpg',
-  '/images/hero_dining_table_1793006123238.jpg',
-  '/images/chair_sculptural_red_1793006161811.jpg',
-  '/images/sideboard_wood_credenza_1793006125267.jpg',
-  '/images/chair_boucle_tub_armchair_1793036387141.jpg',
-  '/images/sofa_crimson_velvet_1793006124449.jpg',
   '/images/table_ash_dining_1793006162351.jpg',
-  '/images/bed_scandinavian_oak_1793037055520.jpg',
+  '/images/sideboard_wood_credenza_1793006125267.jpg',
+  '/images/sofa_crimson_velvet_1793006124449.jpg',
   '/images/chair_cognac_leather_1793027554900.jpg',
   '/images/bedside_floating_nightstand_1793037056711.jpg',
-  '/images/chair_red_lacquer_minimal_1793036387271.jpg',
-  '/images/lifestyle_living_room_1793006125424.jpg',
+  '/images/chair_sculptural_red_1793006161811.jpg',
+  '/images/bed_scandinavian_oak_1793037055520.jpg',
   '/images/lighting_sculptural_lamp_1793037057066.jpg',
-  '/images/chair_teal_armchair_1793027554931.jpg',
-  '/images/mirror_architectural_wood_1793037057093.jpg',
-  '/images/chair_red_curvy_chaise_1793032032304.jpg',
-  '/images/chair_black_dining_1793027555543.jpg',
 ];
 
 export default function Preloader({ onRevealStart, onComplete }: PreloaderProps) {
@@ -40,17 +32,9 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
   }, []);
 
   useEffect(() => {
-    // Check if session already completed intro in this tab
-    const alreadySeen = sessionStorage.getItem('halden_intro_v2_seen');
-    if (alreadySeen) {
-      onRevealStart?.();
-      onComplete();
-      return;
-    }
-
-    // Smooth counting up from 0 to 100%
+    // Measured, professional luxury pacing (~2.6s total duration)
     const startTime = performance.now();
-    const duration = 2000; // 2.0s duration for fluid fast photo montage
+    const duration = 2600;
 
     let animationFrameId: number;
 
@@ -58,16 +42,15 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
       const elapsed = currentTime - startTime;
       const rawProgress = Math.min(100, Math.floor((elapsed / duration) * 100));
 
-      // Ease-out quad curve for fluid pacing
+      // Ease-out quad curve for fluid, professional pacing
       const factor = rawProgress / 100;
-      const eased = Math.min(100, Math.round(100 * (1 - Math.pow(1 - factor, 2.2))));
+      const eased = Math.min(100, Math.round(100 * (1 - Math.pow(1 - factor, 2.0))));
       setProgress(eased);
 
       if (elapsed < duration) {
         animationFrameId = requestAnimationFrame(updateCounter);
       } else {
         setProgress(100);
-        sessionStorage.setItem('halden_intro_v2_seen', 'true');
         
         // Immediately trigger Hero section reveal right as fade out begins
         onRevealStart?.();
@@ -75,7 +58,7 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
 
         setTimeout(() => {
           onComplete();
-        }, 600);
+        }, 550);
       }
     };
 
@@ -84,16 +67,17 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
   }, [onRevealStart, onComplete]);
 
   const handleSkip = () => {
-    sessionStorage.setItem('halden_intro_v2_seen', 'true');
     setProgress(100);
     onRevealStart?.();
     setIsFadingOut(true);
     setTimeout(onComplete, 350);
   };
 
-  // Rapidly cycles through images as numbers increase from 0 to 100
-  // Each ~2.5% progression advances to the next picture in the collection
-  const currentImageIndex = Math.floor(progress / 2.5) % PRELOADER_IMAGES.length;
+  // Measured, professional sequence: smoothly advances to the next piece every 10% progress (~260ms)
+  const currentImageIndex = Math.min(
+    PRELOADER_IMAGES.length - 1,
+    Math.floor((progress / 100) * PRELOADER_IMAGES.length)
+  );
   const currentImage = PRELOADER_IMAGES[currentImageIndex];
 
   return (
@@ -113,21 +97,21 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
 
           {/* Central content container */}
           <div className="relative z-10 flex flex-col items-center text-center px-4">
-            {/* Rapidly flashing preview image in the center */}
+            {/* Elegant preview image in the center */}
             <div className="relative w-64 sm:w-80 aspect-[16/10] overflow-hidden bg-[#E0DDD5] border border-[#D31D21]/30 shadow-sm">
               <div
                 className="w-full h-full will-change-transform"
                 style={{
-                  transform: `scale(${1 + (progress / 100) * 0.14})`,
+                  transform: `scale(${1 + (progress / 100) * 0.08})`,
                   transformOrigin: 'center center',
-                  transition: 'transform 0.08s ease-out',
+                  transition: 'transform 0.1s ease-out',
                 }}
               >
                 <img
                   key={currentImage}
                   src={currentImage}
                   alt="Finind Custom Furniture Manufacturing"
-                  className="w-full h-full object-cover select-none pointer-events-none"
+                  className="w-full h-full object-cover select-none pointer-events-none transition-opacity duration-150"
                   loading="eager"
                   decoding="sync"
                 />
@@ -147,6 +131,7 @@ export default function Preloader({ onRevealStart, onComplete }: PreloaderProps)
               </div>
             </div>
           </div>
+
 
           {/* Discreet Skip Button */}
           <button
